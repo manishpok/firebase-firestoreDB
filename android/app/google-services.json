@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "224896906596",
+    "project_id": "crudoperation-e19be",
+    "storage_bucket": "crudoperation-e19be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:224896906596:android:91a4e18a5ae4b017f5f671",
+        "android_client_info": {
+          "package_name": "com.example.crud_operation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcBBxHuIj8RnsjuNdL6NTmzpYnhf2VLJc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
